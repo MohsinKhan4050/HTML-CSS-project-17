@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+
+.container {
+    width: 330px;
+    height: 100vh;
+    position: relative;
+}
+
+input[type="checkbox"] {
+    display: none;
+}
+
+.container .menu-btn {
+    position: absolute;
+    z-index: 999;
+    color: #fff;
+    background-color: #444;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    top: 10px;
+    left: 10px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.3s ease;
+
+}
+
+#btn:checked~.menu-btn i:before {
+    content: "\f00d";
+}
+
+#btn:checked~.menu-btn {
+    left: 247px;
+}
+
+.sidebar {
+    width: 270px;
+    background-color: #404040;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.4);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: transform 0.3s ease;
+    transform: translateX(-270px);
+}
+
+#btn:checked~.sidebar {
+    transform: translateX(0);
+}
+
+.sidebar-header h2 {
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    background-color: #333;
+}
+
+.sidebar-menu ul li {
+    list-style: none;
+    background-color: #444;
+    padding: 13px 25px;
+    border-bottom: 1px solid #333;
+    border-top: 1px solid #555;
+    transition: background-color 0.2s ease;
+
+}
+
+.sidebar-menu ul li:hover {
+    background-color: #333;
+}
+
+.sidebar-menu ul li a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.sidebar-menu ul li a i {
+    margin-right: 10px;
+}
+
+.sidebar-icons {
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    padding: 25px 0;
+    align-items: center;
+}
+
+.sidebar-icons a i {
+    color: #fff;
+    background-color: #333;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    margin: 0 10px;
+    border-radius: 7px;
+    transition: background-color 0.3s ease;
+    font-size: 20px;
+}
+
+.sidebar-icons a i:hover {
+    background-color: #222;
+}
